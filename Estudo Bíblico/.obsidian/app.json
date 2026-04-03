@@ -1,0 +1,17 @@
+{
+  "showInlineTitle": false,
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "foldIndent": false,
+  "useTab": false,
+  "smartIndentList": false,
+  "spellcheck": false,
+  "readableLineLength": true,
+  "promptDelete": false,
+  "propertiesInDocument": "hidden",
+  "rightToLeft": false,
+  "attachmentFolderPath": "/",
+  "showLineNumber": false,
+  "strictLineBreaks": false,
+  "foldHeading": false
+}
